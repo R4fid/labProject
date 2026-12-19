@@ -6,18 +6,6 @@ import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
 
 public class gameLogic {
-<<<<<<< Updated upstream
-    
-    public static void gameUpdate(Set<String> pressedKeys, double speed){
-        int dx = 0;
-        int dy = 0;
-
-        
-
-        if (pressedKeys.contains("W")) {
-            dy -= speed;
-           // variables.angle = Math.toRadians(90);
-=======
 
     // one flag per player: true = that player has finished the race
     static boolean[] gameOver = {false, false};
@@ -257,28 +245,6 @@ public class gameLogic {
                 variables.camY[i] = oldY;
                 // keep the new angle so the car can turn toward another direction
             }
->>>>>>> Stashed changes
         }
-        if (pressedKeys.contains("S")) {
-            dy += speed;
-            //variables.angle = Math.toRadians(270);
-        }
-        if (pressedKeys.contains("A")) {
-            dx -= speed;
-            //variables.angle = Math.toRadians(180);
-        }
-        if (pressedKeys.contains("D")) {
-            dx += speed;
-            //variables.angle = Math.toRadians(0);
-        }
-        variables.angle = Math.atan2(dy,dx);
-
-        variables.camX += dx;
-        variables.camY += dy;
     }
-<<<<<<< Updated upstream
-        
-    
-=======
->>>>>>> Stashed changes
 }
